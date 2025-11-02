@@ -1,0 +1,1 @@
+(let ([v (vector 40 #t (vector 2))]) v)  

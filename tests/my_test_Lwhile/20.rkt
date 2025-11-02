@@ -1,0 +1,1 @@
+(let ([x (if #t (read) (read))]) x)

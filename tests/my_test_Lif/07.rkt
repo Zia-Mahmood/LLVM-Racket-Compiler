@@ -1,0 +1,1 @@
+(let ([x (read)]) (let ([y (read)]) (if (or (eq? x 2) (< x 1)) (+ y 2) (+ y 10))))

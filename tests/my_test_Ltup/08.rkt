@@ -1,0 +1,1 @@
+(vector-ref (vector 5 6 7) 0)  

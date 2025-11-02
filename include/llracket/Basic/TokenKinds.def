@@ -1,0 +1,62 @@
+#ifndef TOK
+#define TOK(ID)
+#endif
+#ifndef PUNCTUATOR
+#define PUNCTUATOR(ID, SP) TOK(ID)
+#endif
+#ifndef KEYWORD
+#define KEYWORD(ID, FLAG) TOK(kw_##ID)
+#endif
+
+TOK(unknown)
+TOK(eof)
+TOK(integer_literal)
+TOK(identifier)
+
+// Boolean literals
+TOK(boolean_literal)
+
+
+PUNCTUATOR(l_paren, "(")
+PUNCTUATOR(r_paren, ")")
+PUNCTUATOR(l_brack, "[")
+PUNCTUATOR(r_brack, "]")
+PUNCTUATOR(plus, "+")
+PUNCTUATOR(minus, "-")
+PUNCTUATOR(read, "read")
+
+// Comparison operators
+PUNCTUATOR(eq, "eq?")
+PUNCTUATOR(lt, "<")
+PUNCTUATOR(le, "<=")
+PUNCTUATOR(gt, ">")
+PUNCTUATOR(ge, ">=")
+
+PUNCTUATOR(arrow, "->")
+PUNCTUATOR(colon, ":")
+
+// Keywords with feature flags
+// KEYWORD(LET, KEYALL)
+// Keywords for variable handling
+KEYWORD(let, true)
+KEYWORD(if, true)
+KEYWORD(and, true)
+KEYWORD(or, true)
+KEYWORD(not, true)
+KEYWORD(while, KEYALL)
+KEYWORD(set, true)
+KEYWORD(begin, true)
+KEYWORD(void, true)
+KEYWORD(vector, true)
+KEYWORD(vector_ref, true)
+KEYWORD(vector_set, true)
+KEYWORD(vector_length, true)
+KEYWORD(define, true)
+KEYWORD(Integer, true)
+KEYWORD(Boolean, true)
+KEYWORD(Void, true)
+KEYWORD(Vector, true)
+
+#undef KEYWORD
+#undef PUNCTUATOR
+#undef TOK

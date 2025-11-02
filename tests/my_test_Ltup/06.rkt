@@ -1,0 +1,1 @@
+(let ([v (vector (vector 1 2) (vector 3 4))]) (vector-ref (vector-ref v 1) 0))

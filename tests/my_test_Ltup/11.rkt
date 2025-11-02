@@ -1,0 +1,1 @@
+(let ([v (vector 0 0 0)]) (begin (vector-set! v 2 42) (vector-ref v 2)))  

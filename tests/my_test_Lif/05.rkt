@@ -1,0 +1,1 @@
+(let ([x (read)]) (let ([y (read)]) (if (not (>= x 0)) (+ y 10) (+ y 20))))

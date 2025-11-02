@@ -1,0 +1,26 @@
+#ifndef DIAG
+#define DIAG(ID, Level, Msg)
+#endif
+
+DIAG(err_unknown, Error, "Unknown error")
+DIAG(err_unknown_token, Error, "Unknown token")
+DIAG(err_invalid_identifier, Error, "Invalid identifier")
+DIAG(err_invalid_read_in_vector, Error, "Invalid read in vector")
+DIAG(err_expected_identifier, Error, "Expected an identifier")
+DIAG(err_expected_lparen, Error, "Expected opening parenthesis  '(' ")
+DIAG(err_expected_rparen, Error, "Expected closing parenthesis  ')' ")
+DIAG(err_expected_rbrack, Error, "Expected closing bracket  ']' ")
+DIAG(err_unexpected_token, Error, "Unexpected token")
+DIAG(err_expected_expr, Error, "Expected expression")
+DIAG(err_expected_identifier_after_set,Error," Expected Identifier after 'set!'")
+DIAG(err_expected_expr_after_set,Error," Expected expression after 'set!'")
+DIAG(err_expected_expr_after_if,Error," Expected expression after 'if'")
+DIAG(err_expected_cond_after_while,Error," Expected conditional expression after 'while'")
+DIAG(err_expected_body_after_cond_while,Error," Expected body expression after condition in 'while'")
+DIAG(err_expected_expr_after_begin,Error," Expected expression after 'begin'")
+DIAG(err_expected_expr_after_let,Error," Expected expression after 'let'")
+DIAG(err_expected_expr_after_let_body,Error," Expected expression after 'let' body")
+DIAG(err_expected_colon, Error, "Expected ':'")
+DIAG(err_expected_arrow, Error, "Expected '->'")
+DIAG(err_unknown_type, Error, "Unknown type")
+#undef DIAG

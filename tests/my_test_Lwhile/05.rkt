@@ -1,0 +1,1 @@
+(let ([x (read)]) (begin (set! x (+ x 1)) x))
